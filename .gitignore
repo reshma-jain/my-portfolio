@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-server/
+src/generated/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+reference/

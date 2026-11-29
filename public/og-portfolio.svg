@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f5f4ee"/>
+  <circle cx="990" cy="130" r="250" fill="#e5e9d8"/>
+  <circle cx="990" cy="130" r="155" fill="#d2dcc2"/>
+  <path d="M102 440V180h130c91 0 145 48 145 129s-54 131-145 131h-44v80zm86-150h43c35 0 56-13 56-41s-21-40-56-40h-43z" fill="#24332d"/>
+  <text x="102" y="520" fill="#68736a" font-family="Arial, sans-serif" font-size="30" letter-spacing="5">LEAD UI/UX ENGINEER</text>
+  <text x="102" y="570" fill="#24332d" font-family="Arial, sans-serif" font-size="22">Designing clear, considered experiences for complex products.</text>
+</svg>
