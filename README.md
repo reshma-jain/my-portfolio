@@ -30,7 +30,7 @@ npm run build
 npm run preview
 ```
 
-The build produces a client bundle and prerenders the homepage, About, Experience, Projects, all project details, Skills, Contact and Resume pages as static HTML in `dist/`. No automated test runner is currently configured. `npm run content:validate` is the focused check for Markdown content and route inputs.
+The build produces a client bundle, prerenders the homepage, About, Experience, Projects, all project details, Skills, Contact and Resume pages as static HTML in `dist/`, and generates a public resume PDF from the Markdown content. No automated test runner is currently configured. `npm run content:validate` is the focused check for Markdown content and route inputs.
 
 For a local build that mirrors the GitHub project-site subpath:
 
@@ -72,7 +72,7 @@ Edit the relevant Markdown file to update the profile, biography, skills or expe
 
 ### Images and resume
 
-Place approved public images in `public/` and reference them with paths that honor Vite's base URL. Project artwork is currently CSS-based and abstract. The source resume under `reference/` is private, ignored by Git and excluded from the Docker context. The Resume page is a structured overview; no public resume download is provided.
+Place approved public images in `public/` and reference them with paths that honor Vite's base URL. Project artwork is currently CSS-based and abstract. The source resume under `reference/` is private, ignored by Git and excluded from the Docker context. `npm run dev` and `npm run build` generate `public/resume.pdf` from the portfolio Markdown; the generated PDF omits the private DOCX and phone number and is copied into the published site.
 
 ## GitHub Pages deployment
 

@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Check, Mail, MapPin, Sparkles } from 'lucide-react';
+import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Check, Download, Mail, MapPin, Sparkles } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import { getAbout, getExperience, getFeaturedProjects, getProfile, getProject, getProjects, getSkills } from '../content/loadContent';
@@ -297,7 +297,10 @@ export function ResumePage() {
     <main id="main-content" className="page-main">
       <div className="container">
         <PageIntro label="Resume" title="Experience, at a glance." description={`${profile.name} · ${profile.title} · ${profile.location}`} />
-        <div className="resume-notice"><span>RJ</span><p>This page presents a structured overview. The source resume is kept private and is not offered as a public download.</p></div>
+        <a className="button button-dark resume-download" href={`${import.meta.env.BASE_URL}resume.pdf`} download="Reshma-Jain-Resume.pdf">
+          Download resume PDF <Download size={16} aria-hidden="true" />
+        </a>
+        <div className="resume-notice"><span>RJ</span><p>This PDF is generated from the public portfolio content. It excludes the private source document and phone number.</p></div>
         <section className="resume-section">
           <h2>Profile</h2><p>{profile.body}</p>
         </section>

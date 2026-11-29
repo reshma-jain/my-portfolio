@@ -4,4 +4,5 @@ dist-server
 .git
 .env
 reference
+public/resume.pdf
 *.log

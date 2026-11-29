@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node scripts/compile-content.mjs && vite",
-    "build": "node scripts/compile-content.mjs && tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir dist-server && node scripts/prerender.mjs",
+    "dev": "node scripts/compile-content.mjs && node scripts/generate-resume-pdf.mjs && vite",
+    "build": "node scripts/compile-content.mjs && node scripts/generate-resume-pdf.mjs && tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir dist-server && node scripts/prerender.mjs",
     "preview": "vite preview",
     "typecheck": "node scripts/compile-content.mjs && tsc -b",
     "content:validate": "node scripts/compile-content.mjs --check"
@@ -25,6 +25,7 @@
     "@types/react": "^18.3.18",
     "@types/react-dom": "^18.3.5",
     "@vitejs/plugin-react": "^4.3.4",
+    "pdfkit": "^0.21.0",
     "tailwindcss": "^4.0.0",
     "typescript": "~5.7.2",
     "vite": "^6.0.7"

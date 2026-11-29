@@ -7,6 +7,7 @@
 - React Router defines the UI routes. `src/entry-server.tsx` and `scripts/prerender.mjs` render each content-backed route into static HTML for GitHub Pages; preserve this build-time rendering path when adding routes.
 - Keep project-specific copy and metadata in Markdown rather than duplicating it in page components. Add project pages by adding a Markdown file under `content/projects/`.
 - The source DOCX in `reference/` is private working material and is ignored by Git. Never publish or commit it; the site content is summarized in the Markdown files.
+- The downloadable resume is generated from the public Markdown content during development and builds. Keep the private source DOCX and its phone number out of the generated PDF.
 
 ## Commands
 

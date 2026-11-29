@@ -8,3 +8,4 @@ src/generated/
 .DS_Store
 *.log
 reference/
+public/resume.pdf
